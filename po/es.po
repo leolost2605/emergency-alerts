@@ -3,13 +3,12 @@
 # This file is distributed under the same license as the io.github.leolost2605.emergency-alerts package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: io.github.leolost2605.emergency-alerts\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-01-07 13:25+0100\n"
-"PO-Revision-Date: 2025-01-02 22:46-0300\n"
+"PO-Revision-Date: 2026-12-24 01:00-0600\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: es\n"
@@ -21,7 +20,7 @@ msgstr ""
 #: src/Model/Location/Database.vala:33
 #, c-format
 msgid "Replaced location %s with %s"
-msgstr ""
+msgstr "Se reemplazó la ubicación %s por %s"
 
 #: src/Model/Location/Database.vala:34
 msgid ""
@@ -29,10 +28,13 @@ msgid ""
 "the new format. This was done on a best effort basis. Therefore please check "
 "if the new location is correct."
 msgstr ""
+"El formato de las ubicaciones ha cambiado, por lo que su ubicación guardada "
+"se ha convertido al nuevo formato. La conversión es aproximada, así que "
+"compruebe que la nueva ubicación sea correcta."
 
 #: src/Model/Location/Database.vala:41
 msgid "Could not load saved location"
-msgstr ""
+msgstr "No se pudo cargar la ubicación guardada"
 
 #: src/Model/Location/Database.vala:42
 msgid ""
@@ -40,55 +42,59 @@ msgid ""
 "locations are correct or re-add them if necessary. This is a bug and should "
 "be reported to the developers if possible."
 msgstr ""
+"Se produjo un error al cargar las ubicaciones guardadas. Compruebe que sus "
+"ubicaciones guardadas sean correctas o vuelva a añadirlas si es necesario. "
+"Se trata de un fallo de la aplicación; si es posible, informe de él a los "
+"desarrolladores."
 
 #. TODO: Don't hardcode this?
 #: src/Model/Location/FixedLocation.vala:60
 msgid "Country code unknown, alerts might not be supported"
-msgstr ""
+msgstr "Código de país desconocido; es posible que no haya alertas disponibles"
 
 #: src/Model/Location/FixedLocation.vala:62
 msgid "Only air raid alerts are currently supported"
-msgstr ""
+msgstr "Por ahora solo se admiten alertas de ataque aéreo"
 
 #: src/Model/Location/FixedLocation.vala:63
 msgid "Only weather alerts are currently supported"
-msgstr ""
+msgstr "Por ahora solo se admiten alertas meteorológicas"
 
 #: src/Model/Location/FixedLocation.vala:64
 msgid "Currently not supported"
-msgstr ""
+msgstr "No compatible por ahora"
 
 #: src/Model/Location/LocationSearch.vala:106
 msgid "Unknown Country"
-msgstr ""
+msgstr "País desconocido"
 
 #: src/Model/Provider/Warning.vala:125
 #, c-format
 msgid "Since %s"
-msgstr ""
+msgstr "Desde %s"
 
 #: src/Model/Provider/Warning.vala:129
 #, c-format
 msgid "Until %s"
-msgstr ""
+msgstr "Hasta %s"
 
 #: src/Model/Provider/Implementations/Germany.vala:21
 msgid "Germany"
-msgstr ""
+msgstr "Alemania"
 
 #: src/Model/Provider/Implementations/Germany.vala:33
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to get warnings from %s"
-msgstr "No hay alertas para %s."
+msgstr "No se pudieron obtener las alertas de %s"
 
 #: src/Model/Provider/Implementations/Germany.vala:63
-#, fuzzy, c-format
+#, c-format
 msgid "Germany Warning %s"
-msgstr "Nueva alerta para %s"
+msgstr "Alerta de Alemania %s"
 
 #: src/Model/Provider/Implementations/Germany.vala:63
 msgid "Failed to get additional info"
-msgstr ""
+msgstr "No se pudo obtener la información adicional"
 
 #. Source: https://unity.gov.ua/en/2024/07/08/what-to-do-if-you-hear-an-air-raid-warning/
 #: src/Model/Provider/Implementations/Ukraine.vala:8
@@ -108,25 +114,38 @@ msgid ""
 "- If there’s no safe place to go in your building, stay inside and find a "
 "spot away from windows."
 msgstr ""
+"<b>En la calle:</b>\n"
+"- Busque el refugio más cercano (paso subterráneo, estación de metro, "
+"estacionamiento o refugio antiaéreo) y diríjase allí lo más rápido que "
+"pueda.\n"
+"- Evite los edificios importantes para la defensa del país y otras "
+"infraestructuras críticas.\n"
+"<b>En casa:</b>\n"
+"- Asegúrese de apagar todos los aparatos eléctricos, cierre el gas y, si "
+"puede, apague cualquier fuego abierto (cocinas o estufas, chimeneas, etc.).\n"
+"- Salga del lugar lo más rápido posible y diríjase al refugio más cercano.\n"
+"- No use los ascensores durante un ataque aéreo. Baje por las escaleras.\n"
+"- Si no hay un lugar seguro al que ir en su edificio, quédese dentro y "
+"busque un sitio alejado de las ventanas."
 
 #: src/Model/Provider/Implementations/Ukraine.vala:63
 #: src/Model/Provider/Implementations/Ukraine.vala:66
 #: src/Model/Provider/Implementations/Ukraine.vala:89
 msgid "Ukraine"
-msgstr ""
+msgstr "Ucrania"
 
 #: src/Model/Provider/Implementations/Ukraine.vala:63
 msgid "Failed to refresh: parsing failed"
-msgstr ""
+msgstr "No se pudo actualizar: error al analizar los datos"
 
 #: src/Model/Provider/Implementations/Ukraine.vala:89
 #, c-format
 msgid "No area data for state %s"
-msgstr ""
+msgstr "No hay datos de zona para la región %s"
 
 #: src/Model/Provider/Implementations/Ukraine.vala:95
 msgid "Air Raid Alert"
-msgstr ""
+msgstr "Alerta de ataque aéreo"
 
 #: src/Model/Provider/Implementations/Ukraine.vala:96
 #, c-format
@@ -134,18 +153,20 @@ msgid ""
 "An air raid alert is currently active in %s. Please take appropriate safety "
 "measures."
 msgstr ""
+"Hay una alerta de ataque aéreo activa en %s. Tome las medidas de seguridad "
+"adecuadas."
 
 #: src/Model/Provider/Implementations/Ukraine.vala:97
 msgid "Air Raid"
-msgstr ""
+msgstr "Ataque aéreo"
 
 #: src/Model/Provider/Implementations/Ukraine.vala:137
 msgid "Failed to load geo json: "
-msgstr ""
+msgstr "No se pudo cargar el GeoJSON: "
 
 #: src/Model/Provider/Implementations/USWeather.vala:11
 msgid "US Weather"
-msgstr ""
+msgstr "Meteorología de EE. UU."
 
 #: src/Model/Subscription/Subscription.vala:28
 #, c-format
@@ -155,10 +176,11 @@ msgstr "Nueva alerta para %s"
 #: src/Model/Subscription/Subscription.vala:29
 msgid "No information available. Check the app for more details."
 msgstr ""
+"No hay información disponible. Consulte la aplicación para más detalles."
 
 #: src/UI/WarningChooserDialog.vala:38
 msgid "Choose an Alert…"
-msgstr ""
+msgstr "Elija una alerta…"
 
 #: src/UI/WarningPage.vala:62
 msgid "Instructions:"
@@ -184,11 +206,11 @@ msgstr "Alertas de emergencia"
 
 #: src/UI/Window.vala:70
 msgid "Details"
-msgstr ""
+msgstr "Detalles"
 
 #: src/UI/Window.vala:98
 msgid "Disclaimer"
-msgstr ""
+msgstr "Descargo de responsabilidad"
 
 #: src/UI/Window.vala:148
 msgid ""
@@ -204,33 +226,34 @@ msgstr "Panel"
 
 #: src/UI/HomePage/HomePage.vala:19
 msgid "Map"
-msgstr ""
+msgstr "Mapa"
 
 #: src/UI/HomePage/HomePage.vala:22
-#, fuzzy
 msgid "Add new location"
-msgstr "Añadir nueva ubicación…"
+msgstr "Añadir nueva ubicación"
 
 #: src/UI/HomePage/HomePage.vala:25
 msgid "About"
-msgstr ""
+msgstr "Acerca de"
 
 #: src/UI/HomePage/HomePage.vala:28
 msgid "Close"
-msgstr ""
+msgstr "Cerrar"
 
 #: src/UI/HomePage/HomePage.vala:59
 msgid "Network not available. Connect to the Internet to get active alerts."
 msgstr ""
+"Red no disponible. Conéctese a Internet para recibir las alertas activas."
 
 #: src/UI/HomePage/HomePage.vala:65
 msgid ""
 "Loading alerts is taking longer than expected. Please check your connection."
 msgstr ""
+"La carga de alertas está tardando más de lo esperado. Compruebe su conexión."
 
 #: src/UI/HomePage/HomePage.vala:95
 msgid "Home"
-msgstr ""
+msgstr "Inicio"
 
 #: src/UI/HomePage/DashboardPage/DashboardPage.vala:14
 msgid "Add location…"
@@ -238,14 +261,11 @@ msgstr "Añadir ubicación…"
 
 #: src/UI/HomePage/DashboardPage/DashboardPage.vala:22
 msgid "No locations added yet"
-msgstr ""
+msgstr "Aún no se han añadido ubicaciones"
 
 #: src/UI/HomePage/DashboardPage/DashboardPage.vala:23
-#, fuzzy
 msgid "Add a location to start receiving alerts."
-msgstr ""
-"<big><b>Aún no se han añadido ubicaciones</b></big>\n"
-"Agregue una ubicación para comenzar a recibir alertas."
+msgstr "Agregue una ubicación para comenzar a recibir alertas."
 
 #: src/UI/HomePage/DashboardPage/SubscriptionBox.vala:17
 msgid "Remove"
@@ -261,14 +281,16 @@ msgid ""
 "Only showing alerts for your subscribed locations or where the provider "
 "doesn't support location based fetching."
 msgstr ""
+"Solo se muestran las alertas de las ubicaciones que sigue o de proveedores "
+"que no permiten consultar por ubicación."
 
 #: src/UI/HomePage/MapPage/MapPage.vala:29
 msgid "Load All (Experimental)"
-msgstr ""
+msgstr "Cargar todas (experimental)"
 
 #: src/UI/HomePage/MapPage/MapPage.vala:51
 msgid "Load All Alerts?"
-msgstr ""
+msgstr "¿Cargar todas las alertas?"
 
 #: src/UI/HomePage/MapPage/MapPage.vala:52
 msgid ""
@@ -276,35 +298,112 @@ msgid ""
 "result in a large amout of data being downloaded and degraded performance. "
 "Loading all alerts will be automatically disabled again after 3 minutes."
 msgstr ""
+"La carga de todas las alertas es experimental y aún no está optimizada. "
+"Puede descargar una gran cantidad de datos y reducir el rendimiento. Se "
+"desactivará de nuevo automáticamente después de 3 minutos."
 
 #: src/UI/HomePage/MapPage/MapPage.vala:57
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #: src/UI/HomePage/MapPage/MapPage.vala:58
 msgid "Load All Alerts"
-msgstr ""
+msgstr "Cargar todas las alertas"
 
 #: src/UI/LocationSearchPage/LocationSearchPage.vala:42
 #, c-format
 msgid "No places found for %s"
-msgstr ""
+msgstr "No se encontraron lugares para %s"
 
 #: src/UI/LocationSearchPage/LocationSearchPage.vala:42
 msgid "Search for places"
-msgstr ""
+msgstr "Buscar lugares"
 
 #: src/UI/LocationSearchPage/LocationSearchPage.vala:47
 msgid "Try changing search terms"
-msgstr ""
+msgstr "Pruebe con otros términos de búsqueda"
 
 #: src/UI/LocationSearchPage/LocationSearchPage.vala:47
 msgid "Start typing to search…"
-msgstr ""
+msgstr "Empiece a escribir para buscar…"
 
 #: src/UI/LocationSearchPage/LocationSearchPage.vala:106
 msgid "Location Search"
 msgstr "Búsqueda por ubicación"
+
+#: src/Model/Location/CurrentLocation.vala:18
+#: src/UI/AddLocationDialog/AddLocationDialog.vala:19
+msgid "Current Location"
+msgstr "Ubicación actual"
+
+#: src/Model/Location/CurrentLocation.vala:19
+msgid "Getting location…"
+msgstr "Obteniendo la ubicación…"
+
+#: src/Model/Location/CurrentLocation.vala:40
+#, c-format
+msgid "Failed to get location (%s)"
+msgstr "No se pudo obtener la ubicación (%s)"
+
+#: src/Model/Location/CurrentLocation.vala:59
+msgid "Unknown Location"
+msgstr "Ubicación desconocida"
+
+#: src/Model/Provider/Warning.vala:125
+#, c-format
+msgid "From %s"
+msgstr "Desde %s"
+
+#: src/Model/Utils/ProviderTemplate.vala:50
+msgid "Failed to fill warnings for point: "
+msgstr "No se pudieron cargar las alertas de este punto: "
+
+#: src/Model/Utils/ProviderTemplate.vala:57
+msgid "Failed to fill warnings: "
+msgstr "No se pudieron cargar las alertas: "
+
+#: src/Model/Utils/ProviderTemplate.vala:106
+#, c-format
+msgid "Failed to load warning %s: "
+msgstr "No se pudo cargar la alerta %s: "
+
+#: src/UI/AddLocationDialog/AddLocationDialog.vala:20
+msgid "Show alerts for your current location"
+msgstr "Mostrar alertas para su ubicación actual"
+
+#: src/UI/AddLocationDialog/AddLocationDialog.vala:27
+msgid "Search Location"
+msgstr "Buscar ubicación"
+
+#: src/UI/AddLocationDialog/AddLocationDialog.vala:28
+msgid "Add a location by searching for it"
+msgstr "Busque una ubicación para añadirla"
+
+#: src/UI/AddLocationDialog/AddLocationDialog.vala:49
+#: src/UI/AddLocationDialog/AddLocationDialog.vala:55
+#: src/UI/AddLocationDialog/LocationSearchPage.vala:106
+msgid "Add Location"
+msgstr "Añadir ubicación"
+
+#: src/UI/HomePage/HomePage.vala:22
+msgid "Add New Location…"
+msgstr "Añadir nueva ubicación…"
+
+#: src/UI/WarningPage.vala:128
+msgid "Copied to clipboard"
+msgstr "Copiado al portapapeles"
+
+#: src/UI/Widgets/ErrorDialog.vala:15
+#, c-format
+msgid ""
+"An error occured while refreshing alerts for the following locations: %s"
+msgstr ""
+"Se produjo un error al actualizar las alertas de las siguientes ubicaciones: "
+"%s"
+
+#: src/UI/Widgets/ErrorDialog.vala:46
+msgid "Error"
+msgstr "Error"
 
 #: data/io.github.leolost2605.emergency-alerts.desktop.in:7
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:6
@@ -313,7 +412,7 @@ msgstr "Recibir alertas de emergencia"
 
 #: data/io.github.leolost2605.emergency-alerts.desktop.in:9
 msgid "warning;flood;disaster;weather;"
-msgstr ""
+msgstr "alerta;aviso;inundación;desastre;meteorología;tiempo;clima;"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:12
 msgid ""
@@ -321,6 +420,10 @@ msgid ""
 "Supported countries include Germany, the US (only weather alerts) and "
 "Ukraine (only air raid alerts) with more countries coming soon!"
 msgstr ""
+"Alertas de Emergencia es una sencilla aplicación que le envía alertas sobre "
+"sus ubicaciones. Entre los países compatibles están Alemania, EE. UU. (solo "
+"alertas meteorológicas) y Ucrania (solo alertas de ataque aéreo), ¡y pronto "
+"habrá más!"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:15
 msgid "Features:"
@@ -339,41 +442,45 @@ msgstr "Reciba alertas de su autoridad local de protección civil"
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:19
 msgid "Quickly view alerts for your favorite locations on the dashboard"
 msgstr ""
+"Consulte rápidamente en el panel las alertas de sus ubicaciones favoritas"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:20
 msgid "View alerts from all over the world on the map"
-msgstr ""
+msgstr "Vea en el mapa alertas de todo el mundo"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:21
 msgid "Get notifications when new alerts are issued for your saved locations"
 msgstr ""
+"Reciba notificaciones cuando se emitan nuevas alertas para sus ubicaciones "
+"guardadas"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:22
 msgid ""
 "Support for Germany, the US (only weather alerts) and Ukraine (only air raid "
 "alerts) with more countries coming soon"
 msgstr ""
+"Compatible con Alemania, EE. UU. (solo alertas meteorológicas) y Ucrania "
+"(solo alertas de ataque aéreo); pronto habrá más países"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:27
-#, fuzzy
 msgid "Leonhard"
-msgstr "Leonhard Kargl"
+msgstr "Leonhard"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:47
 msgid "The Dashboard showing active alerts"
-msgstr ""
+msgstr "El panel con las alertas activas"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:51
 msgid "Detailed information about an alert"
-msgstr ""
+msgstr "Información detallada sobre una alerta"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:55
 msgid "The map showing active alerts across Germany and Ukraine"
-msgstr ""
+msgstr "El mapa con las alertas activas en Alemania y Ucrania"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:59
 msgid "The Dashboard in dark mode"
-msgstr ""
+msgstr "El panel en modo oscuro"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:66
 msgid ""
@@ -382,6 +489,11 @@ msgid ""
 "powerful than ever — you can choose any point on Earth — and the new map "
 "view lets you see active alerts and affected areas at a glance."
 msgstr ""
+"Esta versión trae por fin las esperadas alertas meteorológicas para EE. UU. "
+"y las alertas de ataque aéreo para Ucrania. Además, la selección de "
+"ubicaciones es más potente que nunca (puede elegir cualquier punto de la "
+"Tierra) y la nueva vista de mapa le permite ver de un vistazo las alertas "
+"activas y las zonas afectadas."
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:69
 msgid ""
@@ -391,58 +503,69 @@ msgid ""
 "might need to re-add them manually. If that happens a notification will be "
 "sent."
 msgstr ""
+"Para hacer todo esto posible, hubo que cambiar la forma en que se guardan "
+"las ubicaciones. La primera vez que abra la aplicación después de "
+"actualizar, esta intentará migrar automáticamente sus ubicaciones. En casos "
+"excepcionales puede que no funcione y tenga que volver a añadirlas "
+"manualmente. Si eso ocurre, se enviará una notificación."
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:72
 msgid "Highlights:"
-msgstr ""
+msgstr "Novedades destacadas:"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:74
 msgid "Weather alerts now available across the U.S."
-msgstr ""
+msgstr "Alertas meteorológicas ya disponibles en todo EE. UU."
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:75
 msgid "Air raid alerts now available for Ukraine"
-msgstr ""
+msgstr "Alertas de ataque aéreo ya disponibles para Ucrania"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:76
 msgid "Pick any point on Earth as a location"
-msgstr ""
+msgstr "Elija cualquier punto de la Tierra como ubicación"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:77
 msgid "New map view showing active alerts and impacted areas"
-msgstr ""
+msgstr "Nueva vista de mapa con las alertas activas y las zonas afectadas"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:83
 msgid ""
 "This release is a minor update that fixes some annoying bugs and prepares "
 "support for an additional country that will be coming soon!"
 msgstr ""
+"Esta versión es una actualización menor que corrige algunos errores molestos "
+"y prepara la compatibilidad con un país más, ¡que llegará pronto!"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:88
 msgid "Fixed an issue that caused icons to not appear"
-msgstr ""
+msgstr "Se corrigió un problema que impedía que aparecieran los iconos"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:89
 msgid ""
 "Use libsoup instead of relying on GVFS. This fixes the file system access "
 "warning in app stores"
 msgstr ""
+"Se usa libsoup en lugar de depender de GVFS. Esto corrige la advertencia de "
+"acceso al sistema de archivos en las tiendas de aplicaciones"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:90
 msgid "Improved performance for the Germany alert provider"
-msgstr ""
+msgstr "Mejor rendimiento del proveedor de alertas de Alemania"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:91
 msgid "Added backend support for pushing alerts instead of periodic polling"
 msgstr ""
+"Se añadió compatibilidad interna para recibir alertas push en lugar de "
+"consultarlas periódicamente"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:92
 msgid "Prepares support for an additional country coming soon"
-msgstr ""
+msgstr "Prepara la compatibilidad con un país más, que llegará pronto"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:98
 msgid "The first release of Emergency Alerts!"
-msgstr ""
+msgstr "¡La primera versión de Alertas de Emergencia!"
 
 #: data/io.github.leolost2605.emergency-alerts.metainfo.xml.in:102
 msgid "Support for multiple locations at once"
